@@ -1,0 +1,19 @@
+# signed-delivery-contracts
+
+> A typed Python service for signing logistics delivery contracts and issuing expiring downloads.
+
+## What this repository proves
+
+User outcome: Signs a delivery contract and returns an expiring object link from one workflow.
+Use case: signed logistics contracts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc"`
+
+Infrai capabilities used: storage.bucket.create, pdf.sign, storage.object.put, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_contract_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
